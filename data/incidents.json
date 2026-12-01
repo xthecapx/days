@@ -176,6 +176,27 @@
       "resolvedBy": "policia",
       "confirmations": 1,
       "updatedAt": "2026-10-23T19:31:07.059Z"
+    },
+    {
+      "id": "inc-009",
+      "number": 9,
+      "date": "2026-12-01",
+      "time": "12:00",
+      "dateLabel": "1 de diciembre - Hora por confirmar",
+      "dateConfirmed": true,
+      "timeConfirmed": false,
+      "impactType": "seguridad",
+      "category": "Sospechosos / Merodeo en el Río",
+      "severity": 4,
+      "pixelX": 80,
+      "pixelY": 109,
+      "lat": 7.006312,
+      "lng": -73.065535,
+      "sector": "Ronda del Río del Hato",
+      "description": "ojo gamines culianding",
+      "resolvedBy": null,
+      "confirmations": 1,
+      "updatedAt": "2026-12-01T15:41:03.384Z"
     }
   ]
 }
